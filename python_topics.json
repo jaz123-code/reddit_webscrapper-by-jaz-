@@ -1,0 +1,187 @@
+[
+  {
+    "subreddit_name": "Python",
+    "url": "https://www.reddit.com/r/Python",
+    "title": "Reddit - The heart of the internet",
+    "scraped_at": "2025-12-29 13:39:46",
+    "python_topics": [
+      {
+        "title": "r/PythonPycon US 2025starts next week!",
+        "type": "python_topic"
+      },
+      {
+        "title": "r/Python Rules",
+        "type": "python_topic"
+      },
+      {
+        "title": "\"How do I\", Help, or similar questions belong in r/LearnPython",
+        "type": "python_topic"
+      },
+      {
+        "title": "Posts must be relevant to the Python Programming Language",
+        "type": "python_topic"
+      },
+      {
+        "title": "When posting projects please include both description text and a link to source code",
+        "type": "python_topic"
+      },
+      {
+        "title": "Join the Python Discord",
+        "type": "python_topic"
+      },
+      {
+        "title": "Related Python communities",
+        "type": "python_topic"
+      }
+    ],
+    "discussions": [
+      {
+        "title": "Sunday Daily Thread: What's everyone working on this week?votes \u2022comments",
+        "url": "/r/Python/comments/1pxck5u/sunday_daily_thread_whats_everyone_working_on/",
+        "type": "discussion"
+      },
+      {
+        "title": "Monday Daily Thread: Project ideas!votes \u2022comments",
+        "url": "/r/Python/comments/1py6pez/monday_daily_thread_project_ideas/",
+        "type": "discussion"
+      },
+      {
+        "title": "Tuesday Daily Thread: Advanced questionsvotes \u2022comment",
+        "url": "/r/Python/comments/1pbt718/tuesday_daily_thread_advanced_questions/",
+        "type": "discussion"
+      },
+      {
+        "title": "\"Why Python Is Removing The GIL\" (13.5 minutes by Core Dumped) -- good explainer on threads",
+        "url": "/r/Python/comments/1pxxket/why_python_is_removing_the_gil_135_minutes_by/",
+        "type": "discussion"
+      },
+      {
+        "title": "Is anyone else choosing not to use AI for programming?",
+        "url": "/r/Python/comments/1p9wluw/is_anyone_else_choosing_not_to_use_ai_for/",
+        "type": "discussion"
+      },
+      {
+        "title": "Released: A modern replacement for PyAutoGUI",
+        "url": "/r/Python/comments/1py070g/released_a_modern_replacement_for_pyautogui/",
+        "type": "discussion"
+      }
+    ]
+  },
+  {
+    "subreddit_name": "Programming",
+    "url": "https://www.reddit.com/r/Programming",
+    "title": "Reddit - The heart of the internet",
+    "scraped_at": "2025-12-29 13:39:49",
+    "python_topics": [],
+    "discussions": []
+  },
+  {
+    "subreddit_name": "learnprogramming",
+    "url": "https://www.reddit.com/r/learnprogramming",
+    "title": "Reddit - The heart of the internet",
+    "scraped_at": "2025-12-29 13:39:52",
+    "python_topics": [
+      {
+        "title": "r/learnprogramming",
+        "type": "python_topic"
+      },
+      {
+        "title": "r/learnprogramming Rules",
+        "type": "python_topic"
+      }
+    ],
+    "discussions": [
+      {
+        "title": "New? READ ME FIRST!votes \u2022comments",
+        "url": "/r/learnprogramming/comments/61oly8/new_read_me_first/",
+        "type": "discussion"
+      },
+      {
+        "title": "What have you been working on recently? [December 27, 2025]votes \u2022comment",
+        "url": "/r/learnprogramming/comments/1pwpamy/what_have_you_been_working_on_recently_december/",
+        "type": "discussion"
+      },
+      {
+        "title": "What have you been working on recently? [June 28, 2025]votes \u2022comments",
+        "url": "/r/learnprogramming/comments/1lmdjuk/what_have_you_been_working_on_recently_june_28/",
+        "type": "discussion"
+      },
+      {
+        "title": "What have you been working on recently? [June 14, 2025]vote \u2022comments",
+        "url": "/r/learnprogramming/comments/1lazih4/what_have_you_been_working_on_recently_june_14/",
+        "type": "discussion"
+      },
+      {
+        "title": "What are the most valuable languages to learn in this day and age?",
+        "url": "/r/learnprogramming/comments/1pxygjl/what_are_the_most_valuable_languages_to_learn_in/",
+        "type": "discussion"
+      },
+      {
+        "title": "Don't listen to people telling you not to learn code due to AI fear mongering",
+        "url": "/r/learnprogramming/comments/1pggizs/dont_listen_to_people_telling_you_not_to_learn/",
+        "type": "discussion"
+      },
+      {
+        "title": "I learned that I don't need to study programming before creating \u2014 I can learn by doing.",
+        "url": "/r/learnprogramming/comments/1pxwwvn/i_learned_that_i_dont_need_to_study_programming/",
+        "type": "discussion"
+      },
+      {
+        "title": "New? READ ME FIRST!",
+        "url": "https://reddit.com/r/learnprogramming/comments/61oly8/new_read_me_first/",
+        "type": "discussion"
+      }
+    ]
+  },
+  {
+    "subreddit_name": "coding",
+    "url": "https://www.reddit.com/r/coding",
+    "title": "Reddit - The heart of the internet",
+    "scraped_at": "2025-12-29 13:39:55",
+    "python_topics": [
+      {
+        "title": "r/coding",
+        "type": "python_topic"
+      },
+      {
+        "title": "r/coding Rules",
+        "type": "python_topic"
+      }
+    ],
+    "discussions": [
+      {
+        "title": "No \"I made a ____\" posts. No AI slop posts. No advertising. No discord links. No surveys.votes \u2022comm...",
+        "url": "/r/coding/comments/1keo68j/no_i_made_a_posts_no_ai_slop_posts_no_advertising/",
+        "type": "discussion"
+      },
+      {
+        "title": "Data Structures and Algorithms ( DSA ) In Java",
+        "url": "/r/coding/comments/1pycqbz/data_structures_and_algorithms_dsa_in_java/",
+        "type": "discussion"
+      },
+      {
+        "title": "Google CEO says vibe coding has made software development 'so much more enjoyable' and 'exciting aga...",
+        "url": "/r/coding/comments/1pa8ex2/google_ceo_says_vibe_coding_has_made_software/",
+        "type": "discussion"
+      },
+      {
+        "title": "How Rate Limiter protect your system from abuse!",
+        "url": "/r/coding/comments/1pxtgza/how_rate_limiter_protect_your_system_from_abuse/",
+        "type": "discussion"
+      },
+      {
+        "title": "see list of known programming language subreddits",
+        "url": "http://www.reddit.com/r/programming/comments/a6qgz/proggit_im_trying_to_compile_all_the_known/",
+        "type": "discussion"
+      }
+    ]
+  },
+  {
+    "subreddit_name": "programminglanguage",
+    "url": "https://www.reddit.com/r/programminglanguage",
+    "title": "Reddit - The heart of the internet",
+    "scraped_at": "2025-12-29 13:39:59",
+    "python_topics": [],
+    "discussions": []
+  }
+]
